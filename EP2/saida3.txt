@@ -1,0 +1,17 @@
+Testando Criterio de Selecao: 'Menor Peso'
+Peso maximo:    20.0
+Peso usado:    20.0
+Valor carregado:    37.0
+Numero de objetos:    8
+
+Testando Criterio de Selecao: 'Maior Valor'
+Peso maximo:    20.0
+Peso usado:    20.0
+Valor carregado:    40.0
+Numero de objetos:    5
+
+Testando Criterio de Selecao: 'Maior Valor Dividido pelo Peso'
+Peso maximo:    20.0
+Peso usado:    20.0
+Valor carregado:    42.0
+Numero de objetos:    5
